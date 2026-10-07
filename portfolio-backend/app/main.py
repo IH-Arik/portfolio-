@@ -9,6 +9,8 @@ from app.core.db import init_db
 from app.api.v1.router import api_router
 from app.services.rag_service import rag_service
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title=settings.PROJECT_NAME,
     openapi_url=f"{settings.API_V1_STR}/openapi.json"
